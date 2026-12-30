@@ -1,2 +1,21 @@
 # Video-Restore
 Repairs deterioration in video based on reference images or starting frames.
+
+This fixes degradation to a video in various forms - color tinging, loss of detail, fuzziness, color drift, oversaturation, color burn, etc.  A lot of this happens particularly if you keep trying to edit the same video clip repeatedly with AI tools like Seedance or WAN VACE.
+
+
+The below video clip starts off ok on both sides but the original gradually deteriorates while the repaired version restores the neutral color of the walls, skin tone, details, etc.
+
+https://github.com/user-attachments/assets/82b4d65e-cdd8-434b-9f56-9dc12087d458
+
+
+<img width="1298" height="645" alt="image" src="https://github.com/user-attachments/assets/cbc3264a-1107-48a4-a45e-3ceac6102cf7" />
+
+<img width="546" height="248" alt="image" src="https://github.com/user-attachments/assets/21acf916-9c03-48d4-8962-163651ea7d7a" />
+
+<img width="548" height="243" alt="image" src="https://github.com/user-attachments/assets/3b20e3ac-94c2-4ba0-a2cf-ccda68ddffa6" />
+
+<img width="1296" height="584" alt="image" src="https://github.com/user-attachments/assets/51b2a73a-4963-4049-a10c-774836363ba4" />
+
+
+<img width="1296" height="584" alt="image" src="https://github.com/user-attachments/assets/4aad795f-3731-4249-a4cf-eb2fa71cf243" />
