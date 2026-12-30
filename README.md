@@ -19,3 +19,26 @@ https://github.com/user-attachments/assets/82b4d65e-cdd8-434b-9f56-9dc12087d458
 
 
 <img width="1296" height="584" alt="image" src="https://github.com/user-attachments/assets/4aad795f-3731-4249-a4cf-eb2fa71cf243" />
+
+
+Credits:
+
+Microsoft Visual C++, native application and processing engine
+
+Windows API / GDI+, desktop interface and video previews
+
+OpenCV, image processing, motion tracking, and optical flow
+
+FFmpeg, video and audio decoding, encoding, and export
+
+[GFPGAN 1.4](https://github.com/TencentARC/GFPGAN) by Tencent ARC, facial detail restoration
+
+[FaceFusion](https://github.com/facefusion/facefusion-assets), ONNX conversion of GFPGAN, further optimized for VideoRestore
+
+[YuNet](https://github.com/opencv/opencv_zoo/tree/main/models/face_detection_yunet) by Shiqi Yu, face detection
+
+Microsoft ONNX Runtime / DirectML, GPU-accelerated model inference
+
+NumPy / PCG, adapted random number generation for film grain synthesis
+
+JSON for Modern C++ / zlib, embedded project settings and compression
